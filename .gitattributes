@@ -1,0 +1,8 @@
+*.py linguist-language=Python linguist-detectable=true
+bin/ara1686 linguist-language=Python
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.md linguist-documentation
+*.gif binary
+*.png binary
+Makefile linguist-vendored
